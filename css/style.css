@@ -1,0 +1,307 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #EEF1F5;
+    color: #202b3a;
+    min-height: 100vh;
+}
+
+.page-container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 24px auto;
+    background: #FFFFFF;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.hero {
+    min-height: 260px;
+    background: linear-gradient(120deg, #142D4E, #23466D);
+    display: flex;
+    align-items: center;
+    padding: 35px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+/* University Logo */
+.university-logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.iiuc-logo {
+    width: 62px;
+    height: 62px;
+    object-fit: contain;
+    background: #FFFFFF;
+    padding: 4px;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.university-name h2 {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 4px;
+}
+
+.university-name p {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #E8EDF4;
+}
+
+/* Gold Line */
+.gold-line {
+    width: 180px;
+    height: 5px;
+    background: #D9AD45;
+    border-radius: 10px;
+    margin-bottom: 22px;
+}
+
+/* Main Heading */
+.hero h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #FFFFFF;
+}
+
+.hero > .hero-content > p {
+    font-size: 18px;
+    color: #E8EDF4;
+    line-height: 1.5;
+}
+
+/* Main Content */
+.main-content {
+    padding: 30px 5%;
+    background: #FFFFFF;
+}
+
+.main-content h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #142D4E;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #4B5563;
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+/* Portal Cards */
+.portal-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 60px;
+}
+
+.portal-card {
+    display: block;
+    text-decoration: none;
+    color: #202b3a;
+    background: #F1F3F6;
+    border: 2px solid #E0E5EC;
+    border-radius: 17px;
+    padding: 22px 16px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.portal-card:hover {
+    background: #FFFFFF;
+    border-color: #23466D;
+    box-shadow: 0 5px 18px rgba(20, 45, 78, 0.10);
+    transform: translateY(-3px);
+}
+
+/* Portal Icons */
+.portal-icon {
+    width: 62px;
+    height: 62px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    margin: 0 auto 17px;
+}
+
+.student-icon {
+    background: #E5EDF7;
+    color: #23466D;
+}
+
+.signup-icon {
+    background: #F8F1DF;
+    color: #A47A22;
+}
+
+.admin-icon {
+    background: #EAEAF2;
+    color: #142D4E;
+}
+
+/* Portal Card Text */
+.portal-card h3 {
+    font-size: 21px;
+    font-weight: bold;
+    color: #142D4E;
+    margin-bottom: 10px;
+}
+
+.portal-card p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #4B5563;
+    margin-bottom: 17px;
+}
+
+.portal-card span {
+    display: inline-block;
+    color: #23466D;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 3px;
+    transition: 0.3s ease;
+}
+
+.portal-card:hover span {
+    color: #142D4E;
+    text-decoration: underline;
+}
+
+/* Homepage Footer */
+footer {
+    width: 100%;
+    min-height: 60px;
+    padding: 17px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #FFFFFF;
+    border-top: 1px solid #E0E5EC;
+}
+
+footer p {
+    width: 100%;
+    margin: 0;
+    color: #333333;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Medium Screens */
+@media (max-width: 900px) {
+    .portal-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .portal-card:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Mobile Screens */
+@media (max-width: 600px) {
+    .page-container {
+        width: 94%;
+        margin: 15px auto;
+        border-radius: 18px;
+    }
+
+    .hero {
+        min-height: 230px;
+        padding: 30px 25px;
+    }
+
+    .university-name h2 {
+        font-size: 26px;
+    }
+
+    .university-name p {
+        font-size: 9px;
+    }
+
+    .iiuc-logo {
+        width: 52px;
+        height: 52px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero > .hero-content > p {
+        font-size: 16px;
+    }
+
+    .main-content {
+        padding: 25px 22px;
+    }
+
+    .main-content h2 {
+        font-size: 28px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    .portal-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-bottom: 45px;
+    }
+
+    .portal-card:last-child {
+        grid-column: auto;
+    }
+
+    .portal-card {
+        padding: 22px;
+    }
+
+    .portal-card h3 {
+        font-size: 22px;
+    }
+
+    .portal-card p {
+        font-size: 16px;
+    }
+
+    footer {
+        min-height: 55px;
+        padding: 15px 12px;
+    }
+
+    footer p {
+        font-size: 13px;
+    }
+}

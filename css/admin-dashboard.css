@@ -1,0 +1,233 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F3F6F4;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #185C42;
+    color: white;
+    padding: 22px 35px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+header h1 {
+    font-size: 25px;
+    margin-bottom: 6px;
+}
+
+header p {
+    font-size: 14px;
+    color: #E4F0E9;
+}
+
+/* Dashboard Layout */
+.dashboard {
+    display: flex;
+    gap: 28px;
+    max-width: 1350px;
+    margin: 35px auto;
+    padding: 0 25px;
+    align-items: flex-start;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 245px;
+    min-width: 245px;
+    background-color: #185C42;
+    padding: 25px 15px;
+    border-radius: 10px;
+    min-height: 520px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.sidebar h3 {
+    color: white;
+    font-size: 18px;
+    padding: 0 10px 20px;
+    border-bottom: 1px solid #638B79;
+    margin-bottom: 15px;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #EAF3ED;
+    text-decoration: none;
+    padding: 14px 12px;
+    margin-bottom: 7px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.sidebar a:visited {
+    color: #EAF3ED;
+}
+
+.sidebar a:hover {
+    background-color: #28785A;
+    color: white;
+}
+
+/* Active Sidebar Link */
+.sidebar a.active {
+    background-color: #28785A;
+    color: white;
+    font-weight: bold;
+    border-left: 4px solid #D9AD45;
+}
+
+/* Sidebar Icons */
+.menu-icon {
+    font-size: 17px;
+    min-width: 20px;
+    text-align: center;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+/* Main Content */
+.content {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Welcome Panel */
+.welcome-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background-color: #FFFFFF;
+    padding: 25px 28px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    border-left: 5px solid #185C42;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.welcome-panel h2 {
+    color: #185C42;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.welcome-panel p {
+    color: #333333;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Day and Date */
+.welcome-date {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
+    color: #185C42;
+    background-color: #E8F1EC;
+    padding: 12px 18px;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+.welcome-day {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.welcome-full-date {
+    font-size: 14px;
+}
+
+/* Section Heading */
+.section-heading {
+    color: #185C42;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* Dashboard Cards */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.dashboard-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    background-color: white;
+    padding: 27px 24px;
+    min-height: 175px;
+    border-radius: 9px;
+    border: 1px solid #E0E8E2;
+    border-left: 5px solid #185C42;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    transition: 0.2s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.09);
+}
+
+.dashboard-card .card-icon {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.dashboard-card h3 {
+    color: #185C42;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.dashboard-card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .dashboard {
+        flex-direction: column;
+        padding: 0 15px;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-panel {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .welcome-date {
+        align-items: flex-start;
+        white-space: normal;
+    }
+}

@@ -1,0 +1,231 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #EEF1F5;
+    color: #202b3a;
+    padding: 30px 15px;
+}
+
+/* Registration Container */
+.registration-container {
+    max-width: 750px;
+    margin: auto;
+    background: #FFFFFF;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+header {
+    background: linear-gradient(120deg, #142D4E, #23466D);
+    color: white;
+    padding: 35px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #FFFFFF;
+}
+
+header p {
+    color: #E8EDF4;
+}
+
+/* Main Content */
+main {
+    padding: 35px;
+}
+
+main h2 {
+    font-size: 27px;
+    color: #142D4E;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #78818c;
+    margin-bottom: 25px;
+}
+
+/* Registration Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 8px;
+    color: #202b3a;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d9dfe7;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #FFFFFF;
+}
+
+input:focus {
+    outline: none;
+    border-color: #23466D;
+    box-shadow: 0 0 0 2px rgba(35, 70, 109, 0.10);
+}
+
+/* Helpful Field Instructions */
+.form-hint {
+    color: #78818c;
+    font-size: 13px;
+    margin-top: -5px;
+}
+
+/* Password Field */
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    display: block;
+    width: 100%;
+    padding: 13px 45px 13px 13px;
+}
+
+/* Show / Hide Password Button */
+form .password-wrapper .toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    color: #555555;
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+    z-index: 2;
+}
+
+form .password-wrapper .toggle-password svg {
+    width: 21px;
+    height: 21px;
+    display: block;
+}
+
+form .password-wrapper .toggle-password:hover {
+    background: transparent;
+    color: #23466D;
+}
+
+/* Register Button */
+form button[type="submit"] {
+    background: #23466D;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s ease;
+}
+
+form button[type="submit"]:hover {
+    background: #142D4E;
+}
+
+/* Error Message */
+.error {
+    color: #c62828;
+    background: #ffebee;
+    border-left: 4px solid #c62828;
+    padding: 14px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.error strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.error p {
+    margin: 0;
+}
+
+/* Success Message */
+.success {
+    color: #24743b;
+    background: #e8f5e9;
+    border-left: 4px solid #24743b;
+    padding: 14px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Links */
+.login-link,
+.back-home {
+    text-align: center;
+    margin-top: 20px;
+}
+
+a {
+    color: #23466D;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #142D4E;
+    text-decoration: underline;
+}
+
+/* Mobile Screens */
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    main {
+        padding: 25px 20px;
+    }
+
+    header {
+        padding: 30px 20px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    main h2 {
+        font-size: 23px;
+    }
+} 

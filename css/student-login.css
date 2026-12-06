@@ -1,0 +1,236 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.student-login-page {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #164B78 0%,
+        #5B86AD 38%,
+        #B7CCDF 70%,
+        #E5EDF5 100%
+    );
+    color: #202b3a;
+}
+
+/* Header */
+header {
+    background: #164B78;
+    padding: 22px 5%;
+    color: #ffffff;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+header p {
+    font-size: 16px;
+    color: #E1EAF3;
+}
+
+/* Main Area */
+main {
+    min-height: calc(100vh - 85px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 20px;
+}
+
+/* Login Box */
+.login-box {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 38px 35px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(15, 45, 75, 0.18);
+}
+
+/* Student Icon */
+.login-icon {
+    width: 82px;
+    height: 82px;
+    background: #E1EAF3;
+    color: #164B78;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 18px;
+}
+
+/* Heading */
+.welcome {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.welcome h2 {
+    font-size: 29px;
+    font-weight: bold;
+    color: #164B78;
+}
+
+/* Error Message */
+.error-message {
+    background: #FCE8E8;
+    color: #B42318;
+    padding: 11px;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+/* Login Form */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #263746;
+    margin-bottom: 9px;
+}
+
+form input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #C9D3DD;
+    border-radius: 7px;
+    font-size: 15px;
+    margin-bottom: 22px;
+    outline: none;
+    background: #ffffff;
+}
+
+form input:focus {
+    border-color: #164B78;
+    box-shadow: 0 0 0 3px rgba(22, 75, 120, 0.12);
+}
+
+/* Password Field */
+.password-wrapper {
+    position: relative;
+    width: 100%;
+    margin-bottom: 22px;
+}
+
+.password-wrapper input {
+    display: block;
+    width: 100%;
+    margin-bottom: 0;
+    padding: 13px 45px 13px 13px;
+}
+
+/* Show/Hide Password Button */
+form .password-wrapper .toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    color: #555555;
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+    z-index: 2;
+}
+
+form .password-wrapper .toggle-password svg {
+    width: 21px;
+    height: 21px;
+    display: block;
+}
+
+form .password-wrapper .toggle-password:hover {
+    background: transparent;
+    color: #164B78;
+}
+
+/* Login Button */
+form button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background: #164B78;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+form button[type="submit"]:hover {
+    background: #0F385B;
+}
+
+/* Back to Home */
+.back-home {
+    text-align: center;
+    margin-top: 24px;
+}
+
+.back-home a {
+    color: #164B78;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-home a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 22px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    main {
+        padding: 25px 16px;
+    }
+
+    .login-box {
+        padding: 30px 23px;
+    }
+
+    .welcome h2 {
+        font-size: 25px;
+    }
+}
